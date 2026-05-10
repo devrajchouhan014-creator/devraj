@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Golden Tooth Multispeciality Dental Clinic | Thane</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        gold: {
+                            50: '#FFFBEB',
+                            100: '#FEF3C7',
+                            200: '#FDE68A',
+                            300: '#FCD34D',
+                            400: '#FBBF24',
+                            500: '#D4AF37',
+                            600: '#B8860B',
+                            700: '#996515',
+                            800: '#7A5C00',
+                            900: '#5C4500',
+                        },
+                        dental: {
+                            50: '#F0F9FF',
+                            100: '#E0F2FE',
+                            500: '#0EA5E9',
+                            600: '#0284C7',
+                            700: '#0369A1',
+                            800: '#075985',
+                            900: '#0C4A6E',
+                        }
+                    },
+                    fontFamily: {
+                        sans: ['Inter', 'sans-serif'],
+                        serif: ['Playfair Display', 'serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .gradient-text {
+            background: linear-gradient(135deg, #D4AF37 0%, #FCD34D 50%, #B8860B 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+        .gold-border {
+            border: 2px solid transparent;
+            background: linear-gradient(white, white) padding-box,
+                        linear-gradient(135deg, #D4AF37, #FCD34D, #B8860B) border-box;
+        }
+        .hero-pattern {
+            background-image: radial-gradient(circle at 1px 1px, rgba(212,175,55,0.15) 1px, transparent 0);
+            background-size: 40px 40px;
+        }
+        .float-animation {
+            animation: float 6s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-20px); }
+        }
+        .shimmer {
+            background: linear-gradient(90deg, transparent, rgba(255,255,255,0.4), transparent);
+            background-size: 200% 100%;
+            animation: shimmer 2s infinite;
+        }
+        @keyframes shimmer {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        .service-card:hover .service-icon {
+            transform: scale(1.1) rotate(5deg);
+        }
+        .service-icon {
+            transition: all 0.3s ease;
+        }
+        .tooth-float {
+            animation: toothBob 3s ease-in-out infinite;
+        }
+        @keyframes toothBob {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-10px) rotate(2deg); }
+        }
+    </style>
+</head>
+<body class="font-sans text-gray-800 antialiased bg-white">
+
+    <!-- Top Bar -->
+    <div class="bg-dental-900 text-white py-2 px-4 text-sm">
+        <div class="max-w-7xl mx-auto flex flex-col md:flex-row justify-between items-center gap-2">
+            <div class="flex items-center gap-6">
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-phone-alt text-gold-400 text-xs"></i>
+                    <span class="font-medium">+91 99306 15554</span>
+                </span>
+                <span class="flex items-center gap-2">
+                    <i class="fas fa-phone-alt text-gold-400 text-xs"></i>
+                    <span class="font-medium">+91 97302 94493</span>
+                </span>
+            </div>
+            <div class="flex items-center gap-2 text-gold-200">
+                <i class="far fa-clock text-xs"></i>
+                <span>Mon-Sat: 10:00 AM - 8:00 PM | Sun: 10:00 AM - 2:00 PM</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="sticky top-0 z-50 bg-white/95 backdrop-blur-md shadow-sm border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between items-center h-20">
+                <!-- Logo -->
+                <div class="flex items-center gap-3 cursor-pointer" onclick="window.scrollTo(0,0)">
+                    <div class="relative w-12 h-12">
+                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-lg tooth-float">
+                            <!-- Golden Tooth SVG -->
+                            <defs>
+                                <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                    <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+                                    <stop offset="50%" style="stop-color:#D4AF37;stop-opacity:1" />
+                                    <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+                                </linearGradient>
+                                <filter id="glow">
+                                    <feGaussianBlur stdDeviation="2" result="coloredBlur"/>
+                                    <feMerge>
+                                        <feMergeNode in="coloredBlur"/>
+                                        <feMergeNode in="SourceGraphic"/>
+                                    </feMerge>
+                                </filter>
+                            </defs>
+                            <!-- Tooth Shape -->
+                            <path d="M50 10 C30 10, 15 25, 15 45 C15 60, 20 75, 25 85 C28 92, 35 95, 40 90 C45 85, 48 75, 50 70 C52 75, 55 85, 60 90 C65 95, 72 92, 75 85 C80 75, 85 60, 85 45 C85 25, 70 10, 50 10 Z" 
+                                  fill="url(#goldGrad)" stroke="#996515" stroke-width="1.5" filter="url(#glow)"/>
+                            <!-- Tooth Detail Lines -->
+                            <path d="M35 35 Q50 45 65 35" stroke="#B8860B" stroke-width="1.5" fill="none" opacity="0.6"/>
+                            <path d="M30 50 Q50 60 70 50" stroke="#B8860B" stroke-width="1.5" fill="none" opacity="0.6"/>
+                            <!-- Shine -->
+                            <ellipse cx="35" cy="30" rx="8" ry="12" fill="white" opacity="0.4" transform="rotate(-20 35 30)"/>
+                        </svg>
+                    </div>
+                    <div class="flex flex-col">
+                        <span class="text-xl font-serif font-bold text-dental-900 leading-tight">The Golden Tooth</span>
+                        <span class="text-xs font-medium text-gold-600 tracking-wider uppercase">Multispeciality Dental Clinic</span>
+                    </div>
+                </div>
+
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex items-center gap-8">
+                    <a href="#home" class="text-gray-700 hover:text-gold-600 font-medium transition-colors">Home</a>
+                    <a href="#about" class="text-gray-700 hover:text-gold-600 font-medium transition-colors">About</a>
+                    <a href="#services" class="text-gray-700 hover:text-gold-600 font-medium transition-colors">Services</a>
+                    <a href="#why-us" class="text-gray-700 hover:text-gold-600 font-medium transition-colors">Why Us</a>
+                    <a href="#testimonials" class="text-gray-700 hover:text-gold-600 font-medium transition-colors">Reviews</a>
+                    <a href="#contact" class="px-6 py-2.5 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-full hover:shadow-lg hover:from-gold-600 hover:to-gold-700 transition-all transform hover:-translate-y-0.5">
+                        Book Appointment
+                    </a>
+                </div>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-btn" class="md:hidden text-gray-700 hover:text-gold-600">
+                    <i class="fas fa-bars text-2xl"></i>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100">
+            <div class="px-4 py-4 space-y-3">
+                <a href="#home" class="block text-gray-700 hover:text-gold-600 font-medium py-2">Home</a>
+                <a href="#about" class="block text-gray-700 hover:text-gold-600 font-medium py-2">About</a>
+                <a href="#services" class="block text-gray-700 hover:text-gold-600 font-medium py-2">Services</a>
+                <a href="#why-us" class="block text-gray-700 hover:text-gold-600 font-medium py-2">Why Us</a>
+                <a href="#contact" class="block px-6 py-3 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-semibold rounded-full text-center mt-4">Book Appointment</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="relative min-h-[90vh] flex items-center bg-gradient-to-br from-dental-50 via-white to-gold-50 hero-pattern overflow-hidden">
+        <div class="absolute top-20 right-20 w-72 h-72 bg-gold-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+        <div class="absolute bottom-20 left-20 w-72 h-72 bg-dental-200 rounded-full mix-blend-multiply filter blur-3xl opacity-30 animate-pulse"></div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20 relative z-10">
+            <div class="grid lg:grid-cols-2 gap-12 items-center">
+                <div class="space-y-8">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-100 text-gold-800 rounded-full text-sm font-semibold border border-gold-200">
+                        <span class="w-2 h-2 bg-gold-500 rounded-full animate-pulse"></span>
+                        Gold Standard Dental Care in Thane
+                    </div>
+                    
+                    <h1 class="text-5xl md:text-6xl lg:text-7xl font-serif font-bold leading-tight text-dental-900">
+                        Where Your Smile<br>
+                        Receives <span class="gradient-text">Gold Standard</span><br>
+                        Care
+                    </h1>
+                    
+                    <p class="text-lg text-gray-600 max-w-lg leading-relaxed">
+                        Experience world-class dentistry with our team of specialists. Over 10 years of excellence in delivering painless, precise, and personalized dental treatments.
+                    </p>
+                    
+                    <div class="flex flex-wrap gap-4">
+                        <a href="#contact" class="px-8 py-4 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-bold rounded-full hover:shadow-xl hover:from-gold-600 hover:to-gold-700 transition-all transform hover:-translate-y-1 flex items-center gap-2">
+                            <i class="fas fa-calendar-check"></i>
+                            Book Consultation
+                        </a>
+                        <a href="tel:+919930615554" class="px-8 py-4 border-2 border-gold-500 text-gold-700 font-bold rounded-full hover:bg-gold-50 transition-all flex items-center gap-2">
+                            <i class="fas fa-phone-alt"></i>
+                            Call Now
+                        </a>
+                    </div>
+
+                    <div class="flex items-center gap-8 pt-4">
+                        <div class="flex items-center gap-2">
+                            <div class="flex text-gold-400 text-sm">
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                                <i class="fas fa-star"></i>
+                            </div>
+                            <span class="text-sm font-semibold text-gray-700">5.0 Rating</span>
+                        </div>
+                        <div class="h-8 w-px bg-gray-300"></div>
+                        <div class="text-sm text-gray-600">
+                            <span class="font-bold text-dental-900">10+</span> Years Experience
+                        </div>
+                    </div>
+                </div>
+
+                <div class="relative">
+                    <div class="relative z-10 bg-white p-6 rounded-3xl shadow-2xl border border-gold-100 float-animation">
+                        <div class="aspect-[4/3] bg-gradient-to-br from-dental-100 to-gold-100 rounded-2xl overflow-hidden relative">
+                            <!-- Dental Chair Illustration Placeholder -->
+                            <div class="absolute inset-0 flex items-center justify-center">
+                                <div class="text-center">
+                                    <div class="w-32 h-32 mx-auto mb-4 relative">
+                                        <svg viewBox="0 0 100 100" class="w-full h-full drop-shadow-2xl">
+                                            <defs>
+                                                <linearGradient id="goldGrad2" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                    <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+                                                    <stop offset="50%" style="stop-color:#D4AF37;stop-opacity:1" />
+                                                    <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+                                                </linearGradient>
+                                            </defs>
+                                            <path d="M50 15 C35 15, 20 25, 20 40 C20 55, 25 65, 30 75 C33 82, 38 85, 42 82 C46 78, 48 70, 50 65 C52 70, 54 78, 58 82 C62 85, 67 82, 70 75 C75 65, 80 55, 80 40 C80 25, 65 15, 50 15 Z" 
+                                                  fill="url(#goldGrad2)" stroke="#996515" stroke-width="1"/>
+                                            <path d="M38 38 Q50 46 62 38" stroke="#B8860B" stroke-width="1.5" fill="none" opacity="0.6"/>
+                                            <ellipse cx="38" cy="32" rx="6" ry="9" fill="white" opacity="0.4" transform="rotate(-15 38 32)"/>
+                                        </svg>
+                                    </div>
+                                    <p class="text-dental-800 font-serif font-bold text-xl">Premium Dental Care</p>
+                                    <p class="text-gold-700 text-sm mt-1">State-of-the-art Equipment</p>
+                                </div>
+                            </div>
+                            <!-- Decorative Elements -->
+                            <div class="absolute top-4 right-4 w-16 h-16 bg-white/80 rounded-full flex items-center justify-center shadow-lg">
+                                <i class="fas fa-tooth text-gold-500 text-2xl"></i>
+                            </div>
+                            <div class="absolute bottom-4 left-4 bg-white/90 backdrop-blur px-4 py-2 rounded-full shadow-lg border border-gold-200">
+                                <span class="text-xs font-bold text-gold-700">✓ Painless Procedures</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Stats Overlay -->
+                        <div class="grid grid-cols-3 gap-4 mt-6">
+                            <div class="text-center p-3 bg-gold-50 rounded-xl">
+                                <div class="text-2xl font-bold text-gold-600">10+</div>
+                                <div class="text-xs text-gray-600">Years Exp.</div>
+                            </div>
+                            <div class="text-center p-3 bg-dental-50 rounded-xl">
+                                <div class="text-2xl font-bold text-dental-600">5000+</div>
+                                <div class="text-xs text-gray-600">Happy Patients</div>
+                            </div>
+                            <div class="text-center p-3 bg-gold-50 rounded-xl">
+                                <div class="text-2xl font-bold text-gold-600">100%</div>
+                                <div class="text-xs text-gray-600">Sterilized</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Floating Badge -->
+                    <div class="absolute -bottom-6 -left-6 bg-white p-4 rounded-2xl shadow-xl border border-gold-200 z-20 animate-bounce" style="animation-duration: 3s;">
+                        <div class="flex items-center gap-3">
+                            <div class="w-12 h-12 bg-gold-100 rounded-full flex items-center justify-center">
+                                <i class="fas fa-award text-gold-600 text-xl"></i>
+                            </div>
+                            <div>
+                                <p class="font-bold text-dental-900 text-sm">Award Winning</p>
+                                <p class="text-xs text-gray-500">Best Clinic in Thane</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16 items-center">
+                <div class="relative">
+                    <div class="absolute -inset-4 bg-gradient-to-r from-gold-200 to-dental-200 rounded-3xl blur-2xl opacity-30"></div>
+                    <div class="relative bg-white rounded-3xl shadow-2xl overflow-hidden border border-gray-100">
+                        <div class="h-96 bg-gradient-to-br from-dental-50 to-gold-50 flex items-center justify-center">
+                            <div class="text-center p-8">
+                                <div class="w-24 h-24 mx-auto mb-6 bg-white rounded-full shadow-lg flex items-center justify-center">
+                                    <svg viewBox="0 0 100 100" class="w-16 h-16">
+                                        <defs>
+                                            <linearGradient id="goldGrad3" x1="0%" y1="0%" x2="100%" y2="100%">
+                                                <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+                                                <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+                                            </linearGradient>
+                                        </defs>
+                                        <path d="M50 15 C35 15, 20 25, 20 40 C20 55, 25 65, 30 75 C33 82, 38 85, 42 82 C46 78, 48 70, 50 65 C52 70, 54 78, 58 82 C62 85, 67 82, 70 75 C75 65, 80 55, 80 40 C80 25, 65 15, 50 15 Z" 
+                                              fill="url(#goldGrad3)"/>
+                                    </svg>
+                                </div>
+                                <h3 class="text-2xl font-serif font-bold text-dental-900 mb-2">The Golden Tooth</h3>
+                                <p class="text-gold-600 font-medium">Excellence in Every Smile</p>
+                            </div>
+                        </div>
+                        <div class="p-8 bg-white">
+                            <div class="flex items-center justify-between">
+                                <div>
+                                    <p class="text-sm text-gray-500 mb-1">Established</p>
+                                    <p class="font-bold text-dental-900">2014</p>
+                                </div>
+                                <div class="h-10 w-px bg-gray-200"></div>
+                                <div>
+                                    <p class="text-sm text-gray-500 mb-1">Location</p>
+                                    <p class="font-bold text-dental-900">Thane, Maharashtra</p>
+                                </div>
+                                <div class="h-10 w-px bg-gray-200"></div>
+                                <div>
+                                    <p class="text-sm text-gray-500 mb-1">Type</p>
+                                    <p class="font-bold text-dental-900">Multispeciality</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="space-y-6">
+                    <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-50 text-gold-700 rounded-full text-sm font-semibold border border-gold-200">
+                        <i class="fas fa-info-circle"></i>
+                        About Our Clinic
+                    </div>
+                    
+                    <h2 class="text-4xl font-serif font-bold text-dental-900 leading-tight">
+                        A Legacy of Precision &<br>
+                        <span class="gradient-text">Compassionate Care</span>
+                    </h2>
+                    
+                    <p class="text-gray-600 leading-relaxed text-lg">
+                        Founded with a vision to redefine dental healthcare in Thane, <strong>The Golden Tooth Multispeciality Dental Clinic</strong> has been transforming smiles for over a decade. Our clinic combines clinical excellence with a gentle, patient-first approach.
+                    </p>
+                    
+                    <p class="text-gray-600 leading-relaxed">
+                        Led by experienced dental specialists with 10+ years of hands-on expertise, we operate on a simple philosophy: every patient deserves gold-standard treatment. From routine check-ups to complex full-mouth rehabilitations, we ensure predictable, safe, and long-lasting results.
+                    </p>
+
+                    <div class="grid grid-cols-2 gap-6 pt-4">
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-gold-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-user-md text-gold-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900">Expert Dentists</h4>
+                                <p class="text-sm text-gray-500">10+ Years Experience</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-dental-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-microscope text-dental-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900">Advanced Tech</h4>
+                                <p class="text-sm text-gray-500">Digital X-Rays & Equipment</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-gold-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-shield-alt text-gold-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900">Safe & Sterile</h4>
+                                <p class="text-sm text-gray-500">100% Sterilization Protocol</p>
+                            </div>
+                        </div>
+                        <div class="flex items-start gap-3">
+                            <div class="w-10 h-10 rounded-lg bg-dental-100 flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-heart text-dental-600"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900">Gentle Care</h4>
+                                <p class="text-sm text-gray-500">Painless Treatments</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gradient-to-b from-gray-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-50 text-gold-700 rounded-full text-sm font-semibold border border-gold-200 mb-4">
+                    <i class="fas fa-tooth"></i>
+                    Our Services
+                </div>
+                <h2 class="text-4xl font-serif font-bold text-dental-900 mb-4">
+                    Comprehensive <span class="gradient-text">Dental Solutions</span>
+                </h2>
+                <p class="text-gray-600 text-lg">
+                    From preventive care to advanced restorative procedures, we offer a full spectrum of dental services under one roof.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Service Cards -->
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-stethoscope text-2xl text-gold-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Dental Check-ups</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Comprehensive oral examinations with digital diagnostics to detect issues early and maintain optimal dental health.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-dental-100 to-dental-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-teeth text-2xl text-dental-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Teeth Cleaning</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Professional scaling and polishing to remove plaque, tartar, and stains for a brighter, healthier smile.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-x-ray text-2xl text-gold-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Digital X-Rays</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Low-radiation digital radiography for precise diagnosis and treatment planning with instant results.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-dental-100 to-dental-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-fill-drip text-2xl text-dental-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Fillings</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Tooth-colored composite fillings that blend naturally with your teeth while restoring strength and function.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-tooth text-2xl text-gold-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Root Canal</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Painless endodontic therapy using advanced rotary instruments to save infected teeth and eliminate pain.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-dental-100 to-dental-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-implant text-2xl text-dental-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Dental Implants</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Permanent tooth replacement solutions using premium titanium implants for a natural look and feel.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-user-md text-2xl text-gold-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Oral Surgery</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Expert surgical procedures including extractions, wisdom tooth removal, and corrective jaw surgery.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-dental-100 to-dental-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-teeth-open text-2xl text-dental-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Crowns & Bridges</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Custom-crafted zirconia and ceramic restorations to repair damaged teeth and replace missing ones.</p>
+                </div>
+
+                <div class="service-card group bg-white rounded-2xl p-8 shadow-lg hover:shadow-2xl transition-all duration-300 border border-gray-100 hover:border-gold-300">
+                    <div class="service-icon w-16 h-16 bg-gradient-to-br from-gold-100 to-gold-200 rounded-2xl flex items-center justify-center mb-6 group-hover:shadow-lg">
+                        <i class="fas fa-magic text-2xl text-gold-700"></i>
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-3">Smile Makeover</h3>
+                    <p class="text-gray-600 text-sm leading-relaxed">Cosmetic treatments including veneers, teeth whitening, and alignment solutions for your dream smile.</p>
+                </div>
+            </div>
+
+            <div class="mt-12 text-center">
+                <p class="text-gray-500 italic text-sm">And many more services including braces, dentures, gum treatments, and pediatric dentistry...</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 bg-dental-900 text-white relative overflow-hidden">
+        <div class="absolute inset-0 opacity-10">
+            <div class="absolute top-0 left-0 w-full h-full bg-[url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%23ffffff\' fill-opacity=\'0.4\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E')]"></div>
+        </div>
+        
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white/10 text-gold-300 rounded-full text-sm font-semibold border border-white/20 mb-4">
+                    <i class="fas fa-star"></i>
+                    Why Choose Us
+                </div>
+                <h2 class="text-4xl font-serif font-bold mb-4">
+                    The Golden Standard <span class="text-gold-400">Difference</span>
+                </h2>
+                <p class="text-dental-100 text-lg">
+                    We don't just treat teeth; we build trust and deliver experiences that make you smile.
+                </p>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                    <div class="w-14 h-14 bg-gold-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-award text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">10+ Years Excellence</h3>
+                    <p class="text-dental-100 text-sm leading-relaxed">A decade of trusted dental care with thousands of successful treatments and happy patients.</p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                    <div class="w-14 h-14 bg-gold-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-user-nurse text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Expert Specialists</h3>
+                    <p class="text-dental-100 text-sm leading-relaxed">Highly qualified dentists with specialized training in multiple domains of dentistry.</p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                    <div class="w-14 h-14 bg-gold-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-cogs text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Modern Technology</h3>
+                    <p class="text-dental-100 text-sm leading-relaxed">State-of-the-art dental chairs, digital X-rays, and advanced sterilization equipment.</p>
+                </div>
+
+                <div class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all">
+                    <div class="w-14 h-14 bg-gold-500/20 rounded-xl flex items-center justify-center mb-6">
+                        <i class="fas fa-heart text-2xl text-gold-400"></i>
+                    </div>
+                    <h3 class="text-xl font-bold mb-3">Patient First</h3>
+                    <p class="text-dental-100 text-sm leading-relaxed">Comfortable environment, transparent pricing, and personalized treatment plans for every patient.</p>
+                </div>
+            </div>
+
+            <!-- Stats -->
+            <div class="mt-16 grid grid-cols-2 md:grid-cols-4 gap-8 border-t border-white/10 pt-12">
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold-400 mb-2">10+</div>
+                    <div class="text-sm text-dental-100">Years of Service</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold-400 mb-2">5000+</div>
+                    <div class="text-sm text-dental-100">Patients Treated</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold-400 mb-2">100%</div>
+                    <div class="text-sm text-dental-100">Sterilization</div>
+                </div>
+                <div class="text-center">
+                    <div class="text-4xl font-bold text-gold-400 mb-2">5.0★</div>
+                    <div class="text-sm text-dental-100">Patient Rating</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section -->
+    <section class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <h2 class="text-4xl font-serif font-bold text-dental-900 mb-4">
+                    Your Journey to a <span class="gradient-text">Perfect Smile</span>
+                </h2>
+                <p class="text-gray-600 text-lg">Simple, seamless, and stress-free dental care in 4 easy steps.</p>
+            </div>
+
+            <div class="grid md:grid-cols-4 gap-8 relative">
+                <!-- Connecting Line -->
+                <div class="hidden md:block absolute top-1/2 left-0 w-full h-0.5 bg-gradient-to-r from-gold-200 via-gold-400 to-gold-200 -translate-y-1/2 z-0"></div>
+
+                <div class="relative z-10 text-center">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center shadow-xl mb-6 text-white text-2xl font-bold border-4 border-white">
+                        1
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-2">Book Appointment</h3>
+                    <p class="text-gray-600 text-sm">Call us or book online. We offer flexible scheduling including weekends.</p>
+                </div>
+
+                <div class="relative z-10 text-center">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-dental-400 to-dental-600 rounded-full flex items-center justify-center shadow-xl mb-6 text-white text-2xl font-bold border-4 border-white">
+                        2
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-2">Consultation</h3>
+                    <p class="text-gray-600 text-sm">Meet our specialist for a thorough examination and digital diagnostics.</p>
+                </div>
+
+                <div class="relative z-10 text-center">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-gold-400 to-gold-600 rounded-full flex items-center justify-center shadow-xl mb-6 text-white text-2xl font-bold border-4 border-white">
+                        3
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-2">Treatment Plan</h3>
+                    <p class="text-gray-600 text-sm">Receive a detailed, transparent treatment plan tailored to your needs.</p>
+                </div>
+
+                <div class="relative z-10 text-center">
+                    <div class="w-20 h-20 mx-auto bg-gradient-to-br from-dental-400 to-dental-600 rounded-full flex items-center justify-center shadow-xl mb-6 text-white text-2xl font-bold border-4 border-white">
+                        4
+                    </div>
+                    <h3 class="text-xl font-bold text-dental-900 mb-2">Smile Confidently</h3>
+                    <p class="text-gray-600 text-sm">Get treated with precision and enjoy your healthy, beautiful smile.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section id="testimonials" class="py-20 bg-gradient-to-b from-gold-50 to-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16">
+                <div class="inline-flex items-center gap-2 px-4 py-2 bg-white text-gold-700 rounded-full text-sm font-semibold border border-gold-200 mb-4 shadow-sm">
+                    <i class="fas fa-quote-left"></i>
+                    Testimonials
+                </div>
+                <h2 class="text-4xl font-serif font-bold text-dental-900 mb-4">
+                    What Our <span class="gradient-text">Patients Say</span>
+                </h2>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="flex text-gold-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed">"The best dental clinic in Thane! Dr. handled my root canal so professionally. Absolutely painless experience. The clinic is spotless and the staff is very caring."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-white font-bold">R</div>
+                        <div>
+                            <p class="font-bold text-dental-900 text-sm">Rahul M.</p>
+                            <p class="text-xs text-gray-500">Root Canal Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="flex text-gold-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed">"Got my dental implants done here. The Golden Tooth truly lives up to its name - gold standard service! Highly recommend for anyone looking for quality dental care."</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-dental-400 to-dental-600 flex items-center justify-center text-white font-bold">S</div>
+                        <div>
+                            <p class="font-bold text-dental-900 text-sm">Sneha K.</p>
+                            <p class="text-xs text-gray-500">Implant Patient</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-8 rounded-2xl shadow-lg border border-gray-100 hover:shadow-xl transition-shadow">
+                    <div class="flex text-gold-400 text-sm mb-4">
+                        <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                    </div>
+                    <p class="text-gray-600 italic mb-6 leading-relaxed">"My kids love coming here! The pediatric dentist is amazing with children. The ambience is calming and they follow strict sterilization protocols. Very satisfied!"</p>
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10 rounded-full bg-gradient-to-br from-gold-400 to-gold-600 flex items-center justify-center text-white font-bold">P</div>
+                        <div>
+                            <p class="font-bold text-dental-900 text-sm">Priya S.</p>
+                            <p class="text-xs text-gray-500">Mother of Two</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid lg:grid-cols-2 gap-16">
+                <div class="space-y-8">
+                    <div>
+                        <div class="inline-flex items-center gap-2 px-4 py-2 bg-gold-50 text-gold-700 rounded-full text-sm font-semibold border border-gold-200 mb-4">
+                            <i class="fas fa-map-marker-alt"></i>
+                            Visit Us
+                        </div>
+                        <h2 class="text-4xl font-serif font-bold text-dental-900 mb-4">
+                            Get in <span class="gradient-text">Touch</span>
+                        </h2>
+                        <p class="text-gray-600 text-lg">Ready for your golden smile? Visit us at either of our convenient Thane locations.</p>
+                    </div>
+
+                    <div class="space-y-6">
+                        <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                            <div class="w-12 h-12 bg-gold-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-pin text-gold-600 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900 mb-1">Location 1</h4>
+                                <p class="text-gray-600 text-sm">106 Boulevard Mall, Majiwada, Near Lodha Paradise, Thane (W), 400601</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                            <div class="w-12 h-12 bg-dental-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-map-pin text-dental-600 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900 mb-1">Location 2</h4>
+                                <p class="text-gray-600 text-sm">Shop No 5, Anandi Niwas, Yashaswi Nagar, Dhokali, Thane (W), 400606</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                            <div class="w-12 h-12 bg-gold-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-phone-alt text-gold-600 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900 mb-1">Phone</h4>
+                                <p class="text-gray-600 text-sm">+91 99306 15554 | +91 97302 94493</p>
+                            </div>
+                        </div>
+
+                        <div class="flex items-start gap-4 p-6 bg-gray-50 rounded-2xl border border-gray-100">
+                            <div class="w-12 h-12 bg-dental-100 rounded-xl flex items-center justify-center flex-shrink-0">
+                                <i class="fas fa-clock text-dental-600 text-lg"></i>
+                            </div>
+                            <div>
+                                <h4 class="font-bold text-dental-900 mb-1">Working Hours</h4>
+                                <p class="text-gray-600 text-sm">Mon - Sat: 10:00 AM - 8:00 PM</p>
+                                <p class="text-gray-600 text-sm">Sunday: 10:00 AM - 2:00 PM</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-gradient-to-br from-dental-50 to-gold-50 p-8 rounded-3xl border border-gold-200 shadow-xl">
+                    <h3 class="text-2xl font-bold text-dental-900 mb-6">Book an Appointment</h3>
+                    <form class="space-y-5" onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly to confirm your appointment.');">
+                        <div class="grid md:grid-cols-2 gap-5">
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Full Name</label>
+                                <input type="text" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all" placeholder="John Doe">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-medium text-gray-700 mb-2">Phone Number</label>
+                                <input type="tel" required class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all" placeholder="+91 98765 43210">
+                            </div>
+                        </div>
+                        
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Email Address</label>
+                            <input type="email" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all" placeholder="john@example.com">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Select Service</label>
+                            <select class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all bg-white">
+                                <option>Dental Check-up</option>
+                                <option>Teeth Cleaning</option>
+                                <option>Root Canal</option>
+                                <option>Dental Implants</option>
+                                <option>Fillings</option>
+                                <option>Oral Surgery</option>
+                                <option>Other</option>
+                            </select>
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Preferred Date</label>
+                            <input type="date" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all">
+                        </div>
+
+                        <div>
+                            <label class="block text-sm font-medium text-gray-700 mb-2">Message</label>
+                            <textarea rows="3" class="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-gold-500 focus:ring-2 focus:ring-gold-200 outline-none transition-all" placeholder="Describe your dental concern..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full py-4 bg-gradient-to-r from-gold-500 to-gold-600 text-white font-bold rounded-xl hover:shadow-lg hover:from-gold-600 hover:to-gold-700 transition-all transform hover:-translate-y-0.5">
+                            Request Appointment
+                        </button>
+                        
+                        <p class="text-xs text-gray-500 text-center">We will call you back to confirm your appointment within 2 hours.</p>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dental-900 text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div class="space-y-4">
+                    <div class="flex items-center gap-3">
+                        <div class="w-10 h-10">
+                            <svg viewBox="0 0 100 100" class="w-full h-full">
+                                <defs>
+                                    <linearGradient id="footGold" x1="0%" y1="0%" x2="100%" y2="100%">
+                                        <stop offset="0%" style="stop-color:#FCD34D;stop-opacity:1" />
+                                        <stop offset="100%" style="stop-color:#B8860B;stop-opacity:1" />
+                                    </linearGradient>
+                                </defs>
+                                <path d="M50 15 C35 15, 20 25, 20 40 C20 55, 25 65, 30 75 C33 82, 38 85, 42 82 C46 78, 48 70, 50 65 C52 70, 54 78, 58 82 C62 85, 67 82, 70 75 C75 65, 80 55, 80 40 C80 25, 65 15, 50 15 Z" 
+                                      fill="url(#footGold)"/>
+                            </svg>
+                        </div>
+                        <div>
+                            <h3 class="font-serif font-bold text-lg">The Golden Tooth</h3>
+                            <p class="text-xs text-gold-400">Multispeciality Dental Clinic</p>
+                        </div>
+                    </div>
+                    <p class="text-dental-200 text-sm leading-relaxed">
+                        Providing gold-standard dental care to Thane residents for over a decade. Your smile is our priority.
+                    </p>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-gold-400">Quick Links</h4>
+                    <ul class="space-y-2 text-sm text-dental-200">
+                        <li><a href="#home" class="hover:text-gold-400 transition-colors">Home</a></li>
+                        <li><a href="#about" class="hover:text-gold-400 transition-colors">About Us</a></li>
+                        <li><a href="#services" class="hover:text-gold-400 transition-colors">Services</a></li>
+                        <li><a href="#testimonials" class="hover:text-gold-400 transition-colors">Testimonials</a></li>
+                        <li><a href="#contact" class="hover:text-gold-400 transition-colors">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-gold-400">Services</h4>
+                    <ul class="space-y-2 text-sm text-dental-200">
+                        <li>Dental Check-ups</li>
+                        <li>Teeth Cleaning</li>
+                        <li>Root Canal Treatment</li>
+                        <li>Dental Implants</li>
+                        <li>Oral Surgery</li>
+                        <li>Cosmetic Dentistry</li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="font-bold text-lg mb-4 text-gold-400">Contact</h4>
+                    <ul class="space-y-3 text-sm text-dental-200">
+                        <li class="flex items-start gap-2">
+                            <i class="fas fa-map-marker-alt mt-1 text-gold-500"></i>
+                            <span>106 Boulevard Mall, Majiwada, Thane (W), 400601</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-phone-alt text-gold-500"></i>
+                            <span>+91 99306 15554</span>
+                        </li>
+                        <li class="flex items-center gap-2">
+                            <i class="fas fa-phone-alt text-gold-500"></i>
+                            <span>+91 97302 94493</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="border-t border-white/10 pt-8 flex flex-col md:flex-row justify-between items-center gap-4">
+                <p class="text-sm text-dental-300"> The Golden Tooth Multispeciality Dental Clinic. All rights reserved.</p>
+                <div class="flex items-center gap-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold-500 transition-colors">
+                        <i class="fab fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold-500 transition-colors">
+                        <i class="fab fa-instagram"></i>
+                    </a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-white/10 flex items-center justify-center hover:bg-gold-500 transition-colors">
+                        <i class="fab fa-whatsapp"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Call Button -->
+    <a href="tel:+919930615554" class="fixed bottom-6 right-6 z-50 w-14 h-14 bg-green-500 rounded-full shadow-2xl flex items-center justify-center text-white text-2xl hover:scale-110 transition-transform animate-pulse">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // Mobile Menu Toggle
+        const mobileBtn = document.getElementById('mobile-menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        
+        mobileBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+        });
+
+        // Smooth Scroll for Anchor Links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                    mobileMenu.classList.add('hidden');
+                }
+            });
+        });
+
+        // Navbar Scroll Effect
+        window.addEventListener('scroll', () => {
+            const nav = document.querySelector('nav');
+            if (window.scrollY > 50) {
+                nav.classList.add('shadow-md');
+            } else {
+                nav.classList.remove('shadow-md');
+            }
+        });
+    </script>
+</body>
+</html>
